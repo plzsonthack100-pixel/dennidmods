@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "dennidmods:blackr"
+    }
+  },
+  "pattern": [
+    "# #",
+    "# #",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "dennidmods:black_rubie_boots"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "dennidmods:enchanted_rainbow_rubie"
+    }
+  },
+  "pattern": [
+    "###",
+    "# #",
+    "   "
+  ],
+  "result": {
+    "count": 1,
+    "id": "dennidmods:enchanted_rainbow_rubie_helmet"
+  }
+}

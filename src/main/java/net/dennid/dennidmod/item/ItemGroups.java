@@ -57,6 +57,36 @@ public class ItemGroups {
                                 entries.add(ModItems.ENRAINBOW_RUBIE_AXE);
                                 entries.add(ModItems.ENRAINBOW_RUBIE_PIC);
                                 entries.add(ModItems.ENRAINBOW_RUBIE_SWORD);
+                                entries.add(ModItems.RUBIE_HELMET);
+                                entries.add(ModItems.RUBIE_CHESTPLATE);
+                                entries.add(ModItems.RUBIE_LEGGINGS);
+                                entries.add(ModItems.RUBIE_BOOTS);
+                                entries.add(ModItems.BLUERUBIE_HELMET);
+                                entries.add(ModItems.BLUERUBIE_CHESTPLATE);
+                                entries.add(ModItems.BLUERUBIE_LEGGINGS);
+                                entries.add(ModItems.BLUERUBIE_BOOTS);
+                                entries.add(ModItems.GREENRUBIE_HELMET);
+                                entries.add(ModItems.GREENRUBIE_CHESTPLATE);
+                                entries.add(ModItems.GREENRUBIE_LEGGINGS);
+                                entries.add(ModItems.GREENRUBIE_BOOTS);
+                                entries.add(ModItems.YELLOWRUBIE_HELMET);
+                                entries.add(ModItems.YELLOWRUBIE_CHESTPLATE);
+                                entries.add(ModItems.YELLOWRUBIE_LEGGINGS);
+                                entries.add(ModItems.YELLOWRUBIE_BOOTS);
+                                entries.add(ModItems.BLACKRUBIE_HELMET);
+                                entries.add(ModItems.BLACKRUBIE_CHESTPLATE);
+                                entries.add(ModItems.BLACKRUBIE_LEGGINGS);
+                                entries.add(ModItems.BLACKRUBIE_BOOTS);
+                                entries.add(ModItems.RAINBOW_RUBIE_HELMET);
+                                entries.add(ModItems.RAINBOW_RUBIE_CHESTPLATE);
+                                entries.add(ModItems.RAINBOW_RUBIE_LEGGINGS);
+                                entries.add(ModItems.ENCHANTED_RAINBOW_RUBIE_BOOTS);
+                                entries.add(ModItems.ENCHANTED_RAINBOW_RUBIE_HELMET);
+                                entries.add(ModItems.ENCHANTED_RAINBOW_RUBIE_CHESTPLATE);
+                                entries.add(ModItems.ENCHANTED_RAINBOW_RUBIE_LEGGINGS);
+
+
+
 
 
 

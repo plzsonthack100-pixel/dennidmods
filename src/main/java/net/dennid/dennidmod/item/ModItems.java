@@ -75,8 +75,68 @@ public static Item GREEN_RUBIE_SWORD = registermoditems("green_rubie_sword", new
             ModToolMaterials.ENRRUBIE, -2, -1.50f))));
     public static Item ENRAINBOW_RUBIE_SWORD = registermoditems("enchanted_rainbow_rubie_sword", new PickaxeItem(ModToolMaterials.ENRRUBIE, new Item.Settings().attributeModifiers(PickaxeItem.createAttributeModifiers(
             ModToolMaterials.ENRRUBIE, -1, 10000))));
+    public static Item RUBIE_HELMET = registermoditems("rubie_helmet", new ArmorItem(ModArmorMaterial.RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(36))));
+    public static Item RUBIE_CHESTPLATE = registermoditems("rubie_chestplate", new ArmorItem(ModArmorMaterial.RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(36))));
+    public static Item RUBIE_LEGGINGS = registermoditems("rubie_leggings", new ArmorItem(ModArmorMaterial.RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(36))));
+    public static Item RUBIE_BOOTS = registermoditems("rubie_boots", new ArmorItem(ModArmorMaterial.RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(36))));
+    public static Item BLUERUBIE_HELMET = registermoditems("blue_rubie_helmet", new ArmorItem(ModArmorMaterial.BLUE_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(40))));
+    public static Item BLUERUBIE_CHESTPLATE = registermoditems("blue_rubie_chestplate", new ArmorItem(ModArmorMaterial.BLUE_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(40))));
+    public static Item BLUERUBIE_LEGGINGS = registermoditems("blue_rubie_leggings", new ArmorItem(ModArmorMaterial.BLUE_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(40))));
+    public static Item BLUERUBIE_BOOTS = registermoditems("blue_rubie_boots", new ArmorItem(ModArmorMaterial.BLUE_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(40))));
+    public static Item GREENRUBIE_HELMET = registermoditems("green_rubie_helmet", new ArmorItem(ModArmorMaterial.GREEN_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(50))));
+    public static Item GREENRUBIE_CHESTPLATE = registermoditems("green_rubie_chestplate", new ArmorItem(ModArmorMaterial.GREEN_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(50))));
+    public static Item GREENRUBIE_LEGGINGS = registermoditems("green_rubie_leggings", new ArmorItem(ModArmorMaterial.GREEN_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(50))));
+    public static Item GREENRUBIE_BOOTS = registermoditems("green_rubie_boots", new ArmorItem(ModArmorMaterial.GREEN_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(50))));
+    public static Item YELLOWRUBIE_HELMET = registermoditems("yellow_rubie_helmet", new ArmorItem(ModArmorMaterial.YELLOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(60))));
+    public static Item YELLOWRUBIE_CHESTPLATE = registermoditems("yellow_rubie_chestplate", new ArmorItem(ModArmorMaterial.YELLOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(60))));
+    public static Item YELLOWRUBIE_LEGGINGS = registermoditems("yellow_rubie_leggings", new ArmorItem(ModArmorMaterial.YELLOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(60))));
+    public static Item YELLOWRUBIE_BOOTS = registermoditems("yellow_rubie_boots", new ArmorItem(ModArmorMaterial.YELLOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(60))));
+    public static Item BLACKRUBIE_HELMET = registermoditems("black_rubie_helmet", new ArmorItem(ModArmorMaterial.BLACK_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(80))));
+    public static Item BLACKRUBIE_CHESTPLATE = registermoditems("black_rubie_chestplate", new ArmorItem(ModArmorMaterial.BLACK_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(80))));
+    public static Item BLACKRUBIE_LEGGINGS = registermoditems("black_rubie_leggings", new ArmorItem(ModArmorMaterial.BLACK_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(80))));
+    public static Item BLACKRUBIE_BOOTS = registermoditems("black_rubie_boots", new ArmorItem(ModArmorMaterial.BLACK_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(80))));
+    public static Item RAINBOW_RUBIE_HELMET = registermoditems("rainbow_rubie_helmet", new ArmorItem(ModArmorMaterial.RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(100))));
+    public static Item RAINBOW_RUBIE_CHESTPLATE = registermoditems("rainbow_rubie_chestplate", new ArmorItem(ModArmorMaterial.RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(100))));
+    public static Item RAINBOW_RUBIE_LEGGINGS = registermoditems("rainbow_rubie_leggings", new ArmorItem(ModArmorMaterial.RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(100))));
+    public static Item RAINBOW_RUBIE_BOOTS = registermoditems("rainbow_rubie_boots", new ArmorItem(ModArmorMaterial.RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(100))));
+    public static Item ENCHANTED_RAINBOW_RUBIE_HELMET = registermoditems("enchanted_rainbow_rubie_helmet", new ArmorItem(ModArmorMaterial.ENCHANTED_RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.HELMET, new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(200))));
+    public static Item ENCHANTED_RAINBOW_RUBIE_CHESTPLATE = registermoditems("enchanted_rainbow_rubie_chestplate", new ArmorItem(ModArmorMaterial.ENCHANTED_RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.CHESTPLATE, new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(200))));
+    public static Item ENCHANTED_RAINBOW_RUBIE_LEGGINGS = registermoditems("enchanted_rainbow_rubie_leggings", new ArmorItem(ModArmorMaterial.ENCHANTED_RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.LEGGINGS, new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(200))));
+    public static Item ENCHANTED_RAINBOW_RUBIE_BOOTS = registermoditems("enchanted_rainbow_rubie_boots", new ArmorItem(ModArmorMaterial.RAINBOW_RUBIE_ARMOR_MATERIAL,
+            ArmorItem.Type.BOOTS, new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(100))));
+
+
+
+
+
     public static void register(){
-       DennidMods.LOGGER.info("Registing item " + DennidMods.MOD_ID);
 
 
        };

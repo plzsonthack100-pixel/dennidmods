@@ -44,7 +44,7 @@ public class ChiselItem extends Item {
         World world = context.getWorld();
         Block block = world.getBlockState(context.getBlockPos()).getBlock();
         if(CHISEL_MAP.containsKey(block)){
-            if(!world.isClient){
+        if(!world.isClient){
                 world.setBlockState(context.getBlockPos(), CHISEL_MAP.get(block).getDefaultState());
                 context.getStack().damage(1, ((ServerWorld) world), ((ServerPlayerEntity) context.getPlayer()),
                         item -> context.getPlayer().sendEquipmentBreakStatus(item, EquipmentSlot.MAINHAND));
