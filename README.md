@@ -1,1 +1,1 @@
-Update 1.0 5/12/26!!!!!!!
+UPDATE 1.0 OUT NOW!!
