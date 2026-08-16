@@ -2,21 +2,20 @@
   "type" : "minecraft:crafting_shaped",
   "category" : "misc",
    "key" : {
-     "#" : {
-       "item" : "dennidmods:rubie"
+     "#"
+        : "dennidmods:rubie"
+     ,
+     "!" :  "dennidmods:bluer"
+     ,
+     "&" :
+       "dennidmods:blackr"
+     ,
+     "%" :
+         "dennidmods:ryellow"
+     ,
+     "@"
+       : "dennidmods:greenr"
      },
-     "!" : {
-       "item" : "dennidmods:bluer"
-     },
-     "&" : {
-       "item" : "dennidmods:blackr"
-     },
-     "%" : {
-       "item" : "dennidmods:ryellow"
-     },
-     "@" : {
-       "item" : "dennidmods:greenr"
-     }},
      "pattern" : [
        "!&!",
        "%#@",

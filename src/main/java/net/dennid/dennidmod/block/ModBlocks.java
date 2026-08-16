@@ -11,19 +11,20 @@ import net.minecraft.item.ItemGroups;
 import net.minecraft.network.packet.CustomPayload;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
+import net.minecraft.registry.RegistryKey;
+import net.minecraft.registry.RegistryKeys;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 
 public class ModBlocks {
     public static final Block RRUBIE_BLOCK = RegisterBM("red_rubie_block", new Block(AbstractBlock.Settings.create().strength(0.707f).requiresTool().
-            sounds(BlockSoundGroup.AMETHYST_BLOCK)
+            sounds(BlockSoundGroup.AMETHYST_BLOCK).registryKey(RegistryKey.of(RegistryKeys.BLOCK,Identifier.of(DennidMods.MOD_ID, "red_rubie_block" )))
             ));
-    public static final Block GRUBIEB = RegisterBM("green_rubie_block", new Block(AbstractBlock.Settings.copy(RRUBIE_BLOCK)));
-    public static final Block RRUBIE = RegisterBM("rainbow_rubie_block", new Block(AbstractBlock.Settings.copy(GRUBIEB)));
-    public static final Block YRUBIE = RegisterBM("yellow_rubie", new Block(AbstractBlock.Settings.copy(GRUBIEB)));
-    public static final Block BRUBIE = RegisterBM("black_rubieb", new Block(AbstractBlock.Settings.copy(GRUBIEB)));
-    public static final Block BBLOCK = RegisterBM("blue_rubieb", new Block(AbstractBlock.Settings.copy(GRUBIEB)));
-    public static final Block GBLOCK= RegisterBM("god_block", new GodsBlock(AbstractBlock.Settings.create().strength(0.70f).requiresTool()));
+
+    public static final Block RRUBIE = RegisterBM("rainbow_rubie_block", new Block(AbstractBlock.Settings.copy(RRUBIE_BLOCK).registryKey(RegistryKey.of(RegistryKeys.BLOCK,Identifier.of(DennidMods.MOD_ID, "rainbow_rubie_block" )))));
+
+
+    public static final Block GBLOCK= RegisterBM("god_block", new GodsBlock(AbstractBlock.Settings.create().strength(0.70f).requiresTool().registryKey(RegistryKey.of(RegistryKeys.BLOCK,Identifier.of(DennidMods.MOD_ID, "god_block" )))));
     public static void RMB(){
 
         DennidMods.LOGGER.info("Registring blocks for " + DennidMods.MOD_ID);
@@ -38,7 +39,7 @@ public class ModBlocks {
     }
     private static void RBI(String name, Block block){
         Registry.register(Registries.ITEM, Identifier.of(DennidMods.MOD_ID, name),
-                new BlockItem(block, new Item.Settings()));
+                new BlockItem(block, new Item.Settings().registryKey(RegistryKey.of(RegistryKeys.ITEM, Identifier.of(DennidMods.MOD_ID, name)))));
 
     }
 

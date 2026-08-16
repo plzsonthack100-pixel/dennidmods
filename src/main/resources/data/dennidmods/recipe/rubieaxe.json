@@ -2,12 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:rubie"
-    },
-    "!": {
-      "item": "minecraft:stick"
-    }
+    "#":  "dennidmods:rubie"
+    ,
+    "!":
+       "minecraft:stick"
+
   },
   "pattern": [
     " ##",

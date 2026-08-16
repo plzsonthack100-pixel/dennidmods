@@ -14,56 +14,14 @@ import net.minecraft.registry.tag.TagKey;
 import java.util.Objects;
 import java.util.function.Supplier;
 
-public enum ModToolMaterials implements ToolMaterial {
+public class ModToolMaterials  {
+public static final ToolMaterial RUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 1861, 8.60f, 3.50f, 22, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial BRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 1991, 9.0F, 4.50F, 25, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial GRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 2000, 10.0F,  4.60F, 27, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial YRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 2100, 11.0F,  5.00F, 30, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial BBRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 2200, 12.0F,  6.00F, 33, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial RRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 2300, 13.0F,  7.00F, 36, ModTags.Items.RUBIE_REPAIR);
+    public static final ToolMaterial ENRRUBIE = new ToolMaterial(ModTags.Blocks.INCORECT, 99999999, 17.0F,  10.00F, 69, ModTags.Items.RUBIE_REPAIR);
 
-    RUBIE(ModTags.Blocks.INCORECT, 1861, 8.60F, 3.50F, 22, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.RUBIE})),
-    BRUBIE(ModTags.Blocks.INCORECT, 1991, 9.0F, 4.50F, 25, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.BLUER})),
-    GRUBIE(ModTags.Blocks.INCORECT, 2000, 10.0F, 4.60F, 27, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.GREENR})),
-    YRUBIE(ModTags.Blocks.INCORECT, 2100, 11.0F, 5.00F, 30, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.RYELLOW})),
-    BBRUBIE(ModTags.Blocks.INCORECT, 2200, 12.0F, 6.00F, 35, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.BLACKR})),
-    RRUBIE(ModTags.Blocks.INCORECT, 2300, 13.0F, 7.00F, 40, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.RAINBOWR})),
-    ENRRUBIE(ModTags.Blocks.INCORECT, 99999999, 5.0F, 9.00F, 40, () -> Ingredient.ofItems(new ItemConvertible[]{ModItems.RAINBOWR})),
 
-    ;
-
-    private final TagKey<Block> inverseTag;
-    private final int itemDurability;
-    private final float miningSpeed;
-    private final float attackDamage;
-    private final int enchantability;
-    private final Supplier<Ingredient> repairIngredient;
-
-    private ModToolMaterials(final TagKey<Block> inverseTag, final int itemDurability, final float miningSpeed, final float attackDamage, final int enchantability, final Supplier<Ingredient> repairIngredient) {
-        this.inverseTag = inverseTag;
-        this.itemDurability = itemDurability;
-        this.miningSpeed = miningSpeed;
-        this.attackDamage = attackDamage;
-        this.enchantability = enchantability;
-        Objects.requireNonNull(repairIngredient);
-        this.repairIngredient = Suppliers.memoize(repairIngredient::get);
-    }
-
-    public int getDurability() {
-        return this.itemDurability;
-    }
-
-    public float getMiningSpeedMultiplier() {
-        return this.miningSpeed;
-    }
-
-    public float getAttackDamage() {
-        return this.attackDamage;
-    }
-
-    public TagKey<Block> getInverseTag() {
-        return this.inverseTag;
-    }
-
-    public int getEnchantability() {
-        return this.enchantability;
-    }
-
-    public Ingredient getRepairIngredient() {
-        return (Ingredient)this.repairIngredient.get();
-    }
 }

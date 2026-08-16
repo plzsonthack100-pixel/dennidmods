@@ -17,12 +17,9 @@ public class ItemGroups {
                             .icon(() -> new ItemStack(ModBlocks.RRUBIE_BLOCK))
                             .displayName(Text.translatable("itemgroup.dennidmods.dennid_mod"))
                             .entries((displayContext, entries) -> {
-                                entries.add(ModBlocks.GRUBIEB);
+
                                 entries.add(ModBlocks.RRUBIE_BLOCK);
                                 entries.add((ModBlocks.RRUBIE));
-                                entries.add((ModBlocks.BBLOCK));
-                                entries.add((ModBlocks.YRUBIE));
-                                entries.add((ModBlocks.BRUBIE));
                                 entries.add(ModBlocks.GBLOCK);
                                 entries.add(ModItems.RUBIE);
                                 entries.add(ModItems.BLUER);

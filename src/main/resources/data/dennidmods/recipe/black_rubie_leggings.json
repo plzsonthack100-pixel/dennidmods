@@ -2,10 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:blackr"
-    }
+    "item": "dennidmods:blackr"
   },
+
+
+
   "pattern": [
     "###",
     "# #",
@@ -16,3 +17,4 @@
     "id": "dennidmods:black_rubie_leggings"
   }
 }
+

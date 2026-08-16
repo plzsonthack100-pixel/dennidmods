@@ -2,12 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key":{
-    "#": {
-      "item" : "dennidmods:bluer"
-    },
-    "!": {
-      "item": "minecraft:stick"
-    }
+    "#" : "dennidmods:bluer"
+    ,
+    "!"
+      : "minecraft:stick"
+
   },
   "pattern": [
     "###",

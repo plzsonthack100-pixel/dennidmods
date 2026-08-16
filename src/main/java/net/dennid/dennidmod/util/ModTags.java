@@ -12,6 +12,8 @@ public class ModTags {
 
     public static class Items{
         public static final TagKey<Item> TITEMS = createTag("trans_items");
+        public static final TagKey<Item> RUBIE_REPAIR = createTag("rubie_repair");
+
 
 
 

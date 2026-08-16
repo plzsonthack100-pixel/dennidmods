@@ -2,12 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:ryellow"
-    },
-    "!": {
-      "item": "minecraft:stick"
-    }
+    "#": "dennidmods:ryellow"
+    ,
+    "!":  "minecraft:stick"
+
   },
   "pattern": [
     " ##",

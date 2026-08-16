@@ -5,9 +5,9 @@
     "#": {
       "item": "dennidmods:rubie"
     },
-    "!": {
-      "item": "minecraft:stick"
-    }
+    "!":
+      "minecraft:stick"
+
   },
   "pattern": [
     " # ",

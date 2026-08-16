@@ -2,9 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:enchanted_rainbow_rubie"
-    }
+    "#":
+       "dennidmods:enchanted_rainbow_rubie"
+
   },
   "pattern": [
     "###",

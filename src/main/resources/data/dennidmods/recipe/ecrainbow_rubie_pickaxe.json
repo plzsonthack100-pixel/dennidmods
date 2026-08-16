@@ -2,12 +2,10 @@
   "type" : "minecraft:crafting_shaped",
   "category" : "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:enchanted_rainbow_rubie"
-    },
-    "!": {
-      "item": "minecraft:stick"
-    }
+    "#": "dennidmods:enchanted_rainbow_rubie",
+
+    "!": "minecraft:stick"
+
   },
   "pattern": [
     "###",

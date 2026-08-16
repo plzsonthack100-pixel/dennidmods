@@ -5,9 +5,9 @@
     "#": {
       "item": "dennidmods:enchanted_rainbow_rubie"
     },
-    "!" : {
-      "item" : "minecraft:stick"
-    }
+    "!" :
+       "minecraft:stick"
+
   },
   "pattern": [
     " # ",

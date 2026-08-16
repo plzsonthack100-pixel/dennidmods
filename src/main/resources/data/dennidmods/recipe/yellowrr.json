@@ -2,12 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:greenr"
+    "#":
+       "dennidmods:greenr"
+    ,
+    "!":
+       "minecraft:gold_ingot"
     },
-    "!": {
-      "item": "minecraft:gold_ingot"
-    }},
     "pattern": [
       "###",
       "#!#",

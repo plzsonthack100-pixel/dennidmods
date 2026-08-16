@@ -4,9 +4,9 @@
     "#": {
       "item": "dennidmods:greenr"
     },
-    "!": {
-      "item" : "minecraft:stick"
-    }
+    "!"
+      : "minecraft:stick"
+
   },
   "pattern": [
     "###",

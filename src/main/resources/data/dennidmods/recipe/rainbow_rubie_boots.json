@@ -2,9 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:rainbowr"
-    }
+    "#"
+      :"dennidmods_rainbowr"
+
   },
   "pattern": [
     "# #",

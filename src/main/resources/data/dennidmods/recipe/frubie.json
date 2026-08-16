@@ -2,12 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category" : "misc",
   "key": {
-    "#": {
-      "item": "minecraft:redstone"
-    },
-    "!" : {
-      "item" : "minecraft:diamond"
-    }
+    "#":
+     "minecraft:redstone"
+    ,
+    "!" :
+       "minecraft:diamond"
+
   },
   "pattern" : [
     "###",

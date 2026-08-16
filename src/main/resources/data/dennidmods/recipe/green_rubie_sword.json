@@ -1,12 +1,12 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "#": {
-      "item": "dennidmods:greenr"
-    },
-    "!": {
-      "item" : "minecraft:stick"
-    }
+    "#":
+       "dennidmods:greenr"
+    ,
+    "!":
+       "minecraft:stick"
+
   },
   "pattern": [
     " # ",

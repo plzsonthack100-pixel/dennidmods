@@ -2,12 +2,11 @@
   "type" : "minecraft:crafting_shaped",
   "category" : "misc",
   "key": {
-    "#": {
-      "item": "dennidmods:blackr"
-    },
-    "!": {
-      "item": "minecraft:stick"
-    }
+
+      "#": "dennidmods:blackr",
+
+    "!": "minecraft:stick"
+
   },
   "pattern": [
     " # ",

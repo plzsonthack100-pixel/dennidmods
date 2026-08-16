@@ -1,6 +1,7 @@
 package net.dennid.dennidmod.datagen;
 
 import net.dennid.dennidmod.item.ModItems;
+import net.dennid.dennidmod.util.ModTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagProvider;
 
@@ -27,7 +28,7 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ModItems.YELLOWRUBIE_CHESTPLATE).add(ModItems.BLACKRUBIE_BOOTS).add(ModItems.BLACKRUBIE_LEGGINGS).add(ModItems.RAINBOW_RUBIE_HELMET)
                 .add(ModItems.RAINBOW_RUBIE_CHESTPLATE).add(ModItems.RAINBOW_RUBIE_BOOTS).add(ModItems.RAINBOW_RUBIE_LEGGINGS).add(ModItems.ENCHANTED_RAINBOW_RUBIE_HELMET)
                 .add(ModItems.ENCHANTED_RAINBOW_RUBIE_CHESTPLATE).add(ModItems.ENCHANTED_RAINBOW_RUBIE_LEGGINGS).add(ModItems.ENCHANTED_RAINBOW_RUBIE_BOOTS);
-
+getOrCreateTagBuilder(ModTags.Items.RUBIE_REPAIR).add(ModItems.RUBIE);
 
     }
 }
